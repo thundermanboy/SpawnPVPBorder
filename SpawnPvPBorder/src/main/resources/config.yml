@@ -1,0 +1,6 @@
+# Radius measured horizontally (X/Z) from the world's spawn point.
+radius: 150000
+
+# Messages sent when PvP is blocked.
+outside-message: "&cPvP is disabled outside 150,000 blocks from spawn."
+victim-message: "&cPvP is disabled in this area."

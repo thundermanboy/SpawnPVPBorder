@@ -1,0 +1,14 @@
+name: SpawnPvPBorder
+version: 1.0.0
+main: com.example.spawnpvpborder.SpawnPvPBorder
+api-version: '1.21'
+description: Enables PvP inside a configurable radius from world spawn and protects players outside it.
+commands:
+  purge:
+    description: Enable or disable server-wide PvP Purge mode.
+    usage: /purge or /purge disable
+    permission: spawnpvpborder.purge
+permissions:
+  spawnpvpborder.purge:
+    description: Allows toggling Purge mode.
+    default: op
